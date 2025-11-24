@@ -1,0 +1,4 @@
+# Active Directory Lab
+
+This is my first IT Homelab project for IT Support.  
+It includes basic AD setup, users, groups, and OU structure.
